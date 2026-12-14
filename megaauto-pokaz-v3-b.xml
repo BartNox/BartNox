@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ogloszenia>
+  <ogloszenie>
+    <dane>
+      <id>V-1416-2</id>
+      <tytul>BMW X5 M 2026</tytul>
+      <tekst>&lt;p&gt;Rok produkcji: 2026&lt;br&gt;Stan: nowy&lt;br&gt;Moc: 625 KM&lt;br&gt;Paliwo: benzyna&lt;br&gt;Pojemność silnika: 4 395 cm3&lt;br&gt;Skrzynia biegów: automatyczna&lt;br&gt;Napęd: 4x4&lt;br&gt;Kolor: szary&lt;/p&gt;</tekst>
+      <kategoria>1089</kategoria>
+      <cena>594959</cena>
+      <waluta>PLN</waluta>
+    </dane>
+    <pola_dodatkowe>
+      <rok-produkcji>2026</rok-produkcji>
+      <stan>nowy</stan>
+      <skrzynia-biegow>automatyczna</skrzynia-biegow>
+      <rodzaj-paliwa>benzyna</rodzaj-paliwa>
+      <moc-silnika>625</moc-silnika>
+      <pojemnosc-silnika>4395</pojemnosc-silnika>
+      <rodzaj-nadwozia>SUV</rodzaj-nadwozia>
+      <kolor>szary</kolor>
+    </pola_dodatkowe>
+    <galeria>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1416-1.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1416-2.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1416-3.jpg</foto>
+    </galeria>
+  </ogloszenie>
+</ogloszenia>

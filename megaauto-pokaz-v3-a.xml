@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ogloszenia>
+  <ogloszenie>
+    <dane>
+      <id>V-1367-2</id>
+      <tytul>BMW i3 469 KM 2026</tytul>
+      <tekst>&lt;p&gt;Rok produkcji: 2026&lt;br&gt;Stan: nowy&lt;br&gt;Przebieg: 5 km&lt;br&gt;Moc: 469 KM&lt;br&gt;Paliwo: elektryczny&lt;br&gt;Skrzynia biegów: automatyczna&lt;br&gt;Napęd: 4x4&lt;br&gt;Kolor: szary&lt;/p&gt;</tekst>
+      <kategoria>1089</kategoria>
+      <cena>273821</cena>
+      <waluta>PLN</waluta>
+    </dane>
+    <pola_dodatkowe>
+      <rok-produkcji>2026</rok-produkcji>
+      <stan>nowy</stan>
+      <przebieg>5</przebieg>
+      <skrzynia-biegow>automatyczna</skrzynia-biegow>
+      <rodzaj-paliwa>elektryczny</rodzaj-paliwa>
+      <moc-silnika>469</moc-silnika>
+      <rodzaj-nadwozia>Sedan / Limuzyna</rodzaj-nadwozia>
+      <kolor>szary</kolor>
+    </pola_dodatkowe>
+    <galeria>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1367-1.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1367-2.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1367-3.jpg</foto>
+    </galeria>
+  </ogloszenie>
+  <ogloszenie>
+    <dane>
+      <id>V-1427-2</id>
+      <tytul>BMW X3 20 xDrive 2026</tytul>
+      <tekst>&lt;p&gt;Rok produkcji: 2026&lt;br&gt;Stan: nowy&lt;br&gt;Przebieg: 10 km&lt;br&gt;Moc: 208 KM&lt;br&gt;Paliwo: benzyna&lt;br&gt;Pojemność silnika: 1 998 cm3&lt;br&gt;Skrzynia biegów: automatyczna&lt;br&gt;Napęd: 4x4&lt;br&gt;Kolor: biały&lt;/p&gt;</tekst>
+      <kategoria>1089</kategoria>
+      <cena>228228</cena>
+      <waluta>PLN</waluta>
+    </dane>
+    <pola_dodatkowe>
+      <rok-produkcji>2026</rok-produkcji>
+      <stan>nowy</stan>
+      <przebieg>10</przebieg>
+      <skrzynia-biegow>automatyczna</skrzynia-biegow>
+      <rodzaj-paliwa>benzyna</rodzaj-paliwa>
+      <moc-silnika>208</moc-silnika>
+      <pojemnosc-silnika>1998</pojemnosc-silnika>
+      <rodzaj-nadwozia>SUV</rodzaj-nadwozia>
+      <kolor>biały</kolor>
+    </pola_dodatkowe>
+    <galeria>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1427-1.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1427-2.jpg</foto>
+    </galeria>
+  </ogloszenie>
+</ogloszenia>
