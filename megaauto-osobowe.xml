@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ogloszenia>
+  <ogloszenie>
+    <dane>
+      <id>V-3</id>
+      <tytul>Citroen C5 2012</tytul>
+      <tekst><![CDATA[<p>Rok produkcji: 2012. Przebieg: 355 438 km.</p>]]></tekst>
+      <kategoria>1089</kategoria>
+      <cena>5899</cena>
+      <waluta>PLN</waluta>
+      <paliwo>Diesel</paliwo>
+      <kolor>Szary metalic</kolor>
+      <wyposazenie>Kombi (typ nadwozia); 5 drzwi; Szyby barwione; Relingi dachowe; Dach panorama; Halogeny przednie; Felgi aluminiowe; Welurowa tapicerka; Wielofunkcyjna kierownica; Radio; Klimatyzacja; Komputer (pokładowy); ABS; ASR; 6 Air Bag; Elektryczne lusterka; Centralny zamek; Park Tronic; Immobiliser; Alarm fabryczny; 4x2; Skrzynia manualna</wyposazenie>
+    </dane>
+    <pola_dodatkowe />
+    <galeria />
+  </ogloszenie>
+  <ogloszenie>
+    <dane>
+      <id>V-4</id>
+      <tytul>Hyundai i30 1.6 D 2016</tytul>
+      <tekst><![CDATA[<p>Rok produkcji: 2016. Przebieg: 386 019 km.</p>]]></tekst>
+      <kategoria>1089</kategoria>
+      <cena>15900</cena>
+      <waluta>PLN</waluta>
+      <paliwo>Diesel</paliwo>
+      <kolor>BIAŁY</kolor>
+      <wyposazenie>Barwione szyby; Światła do jazdy dziennej LED; Koła: 195/65 R15; Elektryczne sterowanie lusterek; Radio; Komputer pokładowy; Wielofunkcyjna kierownica; AUX i USB; Klimatyzacja; 6 poduszek AirBag; Manualna skrzynia biegów; ABS; ASR; Centralny zamek; Czujnik deszczu</wyposazenie>
+    </dane>
+    <pola_dodatkowe />
+    <galeria />
+  </ogloszenie>
+  <ogloszenie>
+    <dane>
+      <id>V-6</id>
+      <tytul>Ford Focus 2017</tytul>
+      <tekst><![CDATA[<p>Rok produkcji: 2017. Przebieg: 310 732 km.</p>]]></tekst>
+      <kategoria>1089</kategoria>
+      <cena>15900</cena>
+      <waluta>PLN</waluta>
+      <paliwo>Diesel</paliwo>
+      <kolor>niebieski blazer</kolor>
+      <wyposazenie>Halogeny na dachu; Szyby barwione; Koła: **205/55 R16**; Elektrycznie sterowane lusterka zewnętrzne; Centralny zamek; Welurowa tapicerka; Radio fabryczne; Telefon Bluetooth; Wielofunkcyjna kierownica; Ogrzewana przednia szyba; Manualna skrzynia biegów; ABS (system zapobiegający blokowaniu kół); ASR (kontrola trakcji); 6 poduszek powietrznych (airbag); Tempomat</wyposazenie>
+    </dane>
+    <pola_dodatkowe />
+    <galeria />
+  </ogloszenie>
+</ogloszenia>
