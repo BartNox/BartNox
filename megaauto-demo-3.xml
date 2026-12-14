@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ogloszenia>
+  <ogloszenie>
+    <dane>
+      <id>V-411</id>
+      <tytul>Bmw X3 2022</tytul>
+      <tekst>&lt;p&gt;Rok produkcji: 2022. Przebieg: 88 192 km.&lt;/p&gt;</tekst>
+      <kategoria>1089</kategoria>
+      <cena>128293</cena>
+      <waluta>PLN</waluta>
+      <rocznik>2022</rocznik>
+      <stan>używany</stan>
+      <przebieg>88192</przebieg>
+      <skrzynia-biegow>automatyczna</skrzynia-biegow>
+      <paliwo>diesel</paliwo>
+      <pojemnosc-silnika>1995</pojemnosc-silnika>
+      <kolor>biały</kolor>
+      <moc-silnika>190</moc-silnika>
+    </dane>
+    <pola_dodatkowe />
+    <galeria>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-411-1.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-411-2.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-411-3.jpg</foto>
+    </galeria>
+  </ogloszenie>
+  <ogloszenie>
+    <dane>
+      <id>V-408</id>
+      <tytul>Volkswagen Multivan 2024</tytul>
+      <tekst>&lt;p&gt;Rok produkcji: 2024. Przebieg: 84 562 km.&lt;/p&gt;</tekst>
+      <kategoria>1089</kategoria>
+      <cena>197398</cena>
+      <waluta>PLN</waluta>
+      <rocznik>2024</rocznik>
+      <stan>używany</stan>
+      <przebieg>84562</przebieg>
+      <skrzynia-biegow>automatyczna</skrzynia-biegow>
+      <paliwo>diesel</paliwo>
+      <pojemnosc-silnika>1968</pojemnosc-silnika>
+      <kolor>czerwony</kolor>
+      <moc-silnika>204</moc-silnika>
+    </dane>
+    <pola_dodatkowe />
+    <galeria>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-408-1.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-408-2.jpg</foto>
+    </galeria>
+  </ogloszenie>
+  <ogloszenie>
+    <dane>
+      <id>V-394</id>
+      <tytul>Mazda 6 2023</tytul>
+      <tekst>&lt;p&gt;Rok produkcji: 2023. Przebieg: 49 395 km.&lt;/p&gt;</tekst>
+      <kategoria>1089</kategoria>
+      <cena>81951</cena>
+      <waluta>PLN</waluta>
+      <rocznik>2023</rocznik>
+      <stan>używany</stan>
+      <przebieg>49395</przebieg>
+      <skrzynia-biegow>automatyczna</skrzynia-biegow>
+      <paliwo>benzyna</paliwo>
+      <pojemnosc-silnika>1998</pojemnosc-silnika>
+      <kolor>srebrny</kolor>
+      <moc-silnika>165</moc-silnika>
+    </dane>
+    <pola_dodatkowe />
+    <galeria>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-394-1.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-394-2.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-394-3.jpg</foto>
+    </galeria>
+  </ogloszenie>
+</ogloszenia>
