@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ogloszenia>
+  <ogloszenie>
+    <dane>
+      <id>V-1427</id>
+      <tytul>BMW X3 20 xDrive 2026</tytul>
+      <tekst>&lt;p&gt;Rok produkcji: 2026&lt;br&gt;Stan: nowy&lt;br&gt;Przebieg: 10 km&lt;br&gt;Moc: 208 KM&lt;br&gt;Paliwo: benzyna&lt;br&gt;Pojemność silnika: 1 998 cm3&lt;br&gt;Skrzynia biegów: automatyczna&lt;br&gt;Napęd: 4x4&lt;br&gt;Kolor: biały&lt;/p&gt;</tekst>
+      <kategoria>1089</kategoria>
+      <cena>228228</cena>
+      <waluta>PLN</waluta>
+    </dane>
+    <pola_dodatkowe>
+      <rok-produkcji>
+        <value>2026</value>
+        <label>2026</label>
+      </rok-produkcji>
+      <stan>nowy</stan>
+      <przebieg>
+        <value>10</value>
+        <label>10</label>
+      </przebieg>
+      <skrzynia-biegow>automatyczna</skrzynia-biegow>
+      <rodzaj-paliwa>benzyna</rodzaj-paliwa>
+      <moc-silnika>
+        <value>208</value>
+        <label>208</label>
+      </moc-silnika>
+      <pojemnosc-silnika>1998</pojemnosc-silnika>
+      <rodzaj-nadwozia>SUV</rodzaj-nadwozia>
+      <kolor>biały</kolor>
+    </pola_dodatkowe>
+    <galeria>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1427-1.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1427-2.jpg</foto>
+    </galeria>
+  </ogloszenie>
+</ogloszenia>
