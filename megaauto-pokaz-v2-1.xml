@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ogloszenia>
+  <ogloszenie>
+    <dane>
+      <id>V-1423</id>
+      <tytul>BMW 318d Sedan 2026</tytul>
+      <tekst>&lt;p&gt;Rok produkcji: 2026&lt;br&gt;Stan: nowy&lt;br&gt;Przebieg: 10 km&lt;br&gt;Moc: 150 KM&lt;br&gt;Paliwo: diesel&lt;br&gt;Pojemność silnika: 1 995 cm3&lt;br&gt;Skrzynia biegów: automatyczna&lt;br&gt;Napęd: tylny&lt;br&gt;Kolor: biały&lt;/p&gt;</tekst>
+      <kategoria>1089</kategoria>
+      <cena>173171</cena>
+      <waluta>PLN</waluta>
+    </dane>
+    <pola_dodatkowe>
+      <rok-produkcji>2026</rok-produkcji>
+      <stan>nowy</stan>
+      <przebieg>10</przebieg>
+      <skrzynia-biegow>automatyczna</skrzynia-biegow>
+      <rodzaj-paliwa>diesel</rodzaj-paliwa>
+      <moc-silnika>150</moc-silnika>
+      <pojemnosc-silnika>1995</pojemnosc-silnika>
+      <rodzaj-nadwozia>Sedan / Limuzyna</rodzaj-nadwozia>
+      <kolor>biały</kolor>
+    </pola_dodatkowe>
+    <galeria>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1423-1.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1423-2.jpg</foto>
+      <foto>https://raw.githubusercontent.com/BartNox/BartNox/main/foto/v-1423-3.jpg</foto>
+    </galeria>
+  </ogloszenie>
+</ogloszenia>
